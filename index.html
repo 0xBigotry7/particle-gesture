@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hand Gesture Particle System</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    
+    <!-- UI Overlay -->
+    <div id="ui-container">
+      <div class="header">
+        <h1>Particle Motion</h1>
+        <div class="status" id="status">Waiting for camera...</div>
+      </div>
+
+      <div class="controls">
+        <div class="control-group">
+          <label>Shape</label>
+          <div class="shape-selector">
+            <button class="shape-btn active" data-shape="heart">Heart</button>
+            <button class="shape-btn" data-shape="flower">Flower</button>
+            <button class="shape-btn" data-shape="saturn">Saturn</button>
+            <button class="shape-btn" data-shape="fireworks">Fireworks</button>
+            <button class="shape-btn" data-shape="buddha">Meditate</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label>Color Theme</label>
+          <input type="color" id="color-picker" value="#ff0055">
+        </div>
+
+        <div class="control-group">
+          <button id="fullscreen-btn">Toggle Fullscreen</button>
+        </div>
+      </div>
+
+      <!-- Camera Preview -->
+      <div class="camera-preview">
+        <video id="input-video" playsinline></video>
+        <canvas id="output-canvas"></canvas>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
